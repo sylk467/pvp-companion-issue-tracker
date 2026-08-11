@@ -1,0 +1,88 @@
+name: Bug report
+description: Report a bug in PvP Companion
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please fill out every field. Reports missing the addon version or the error text usually can't be acted on.
+
+  - type: input
+    id: addon-version
+    attributes:
+      label: Addon version
+      description: Shown in the addon list on the WoW character select screen, or on the CurseForge file you downloaded.
+      placeholder: "1.4.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game-flavor
+    attributes:
+      label: Game version
+      options:
+        - Retail
+        - Classic Era
+        - Hardcore
+        - Season of Discovery
+        - Mists of Pandaria Classic
+        - PTR / Beta
+    validations:
+      required: true
+
+  - type: input
+    id: build
+    attributes:
+      label: WoW build number
+      description: "Type /run print(select(2, GetBuildInfo())) in chat."
+      placeholder: "62213"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What went wrong, and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Enter a rated battleground
+        2. Open the config panel
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: lua-error
+    attributes:
+      label: Lua error
+      description: Full error text from BugSack/BugGrabber, if there was one. This is automatically formatted as code — no backticks needed.
+      render: text
+    validations:
+      required: false
+
+  - type: dropdown
+    id: only-addon
+    attributes:
+      label: Does it still happen with only PvP Companion enabled?
+      options:
+        - "Yes, still happens"
+        - "No, another addon is involved"
+        - "Not tested"
+    validations:
+      required: true
+
+  - type: textarea
+    id: other-addons
+    attributes:
+      label: Other addons
+      description: Relevant addons you have enabled, especially other PvP or unit frame addons.
+    validations:
+      required: false

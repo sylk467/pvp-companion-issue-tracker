@@ -22,11 +22,7 @@ body:
     attributes:
       label: Game version
       options:
-        - Retail
-        - Classic Era
-        - Hardcore
-        - Season of Discovery
-        - Mists of Pandaria Classic
+        - Retail (Midnight)
         - PTR / Beta
     validations:
       required: true

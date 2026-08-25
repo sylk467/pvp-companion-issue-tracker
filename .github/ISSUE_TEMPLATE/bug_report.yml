@@ -13,7 +13,7 @@ body:
     attributes:
       label: Addon version
       description: Shown in the addon list on the WoW character select screen, or on the CurseForge file you downloaded.
-      placeholder: "1.4.2"
+      placeholder: "0.1.0-beta.1"
     validations:
       required: true
 
